@@ -25,10 +25,9 @@ Feel free to contact us:
 ![Import02](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/b2a85e9c-69af-4f96-a184-3183cf53a6e5)
 
 * Under Content browser root will be created folder _Storyline_* 
-![Import03](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/969611b8-aaf8-4573-9b6e-6fe290a3339a)
-
-* Basic import is complete! All dialogs, quests, character and item data is stored in Unreal Engine Data Tables
 ![Import04](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/c72cea57-0cdd-4c41-855b-f72eef693c23)
+
+Basic import is complete!
 
 ## 2. Mappings between **Storyline Editor** data and **Unreal Engine** Data Tables
 
