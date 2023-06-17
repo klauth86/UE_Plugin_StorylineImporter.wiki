@@ -28,6 +28,7 @@ Feel free to contact us:
 ![Import03](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/969611b8-aaf8-4573-9b6e-6fe290a3339a)
 
 Basic import is complete!
+![Import04](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/c72cea57-0cdd-4c41-855b-f72eef693c23)
 
 ## 2. Mappings between **Storyline Editor** data and **Unreal Engine** Data Tables
 
