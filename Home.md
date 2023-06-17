@@ -19,13 +19,13 @@ Feel free to contact us:
 * Install plugin to your project and restart **Unreal Engine** editor
 
 * Click _Window => Import Storyline_
-![Import01](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/8ddace57-1131-451c-ad83-821d855a3a88)
+![Import01](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/f19c0c6a-c0d8-4eb1-8ff9-75d4e3c89614)
 
 * Choose XML data that was created with **Storyline Editor**
-![Import02](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/640da19c-04fc-4ae9-935a-7cca59aa27a8)
+![Import02](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/b2a85e9c-69af-4f96-a184-3183cf53a6e5)
 
 * Under Content browser root will be created folder _Storyline_ with set of Data Tables
-![Import04](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/4855baa5-d627-4fde-a272-2cdef72f0324)
+![Import03](https://github.com/klauth86/UE_Plugin_StorylineImporter/assets/19683396/969611b8-aaf8-4573-9b6e-6fe290a3339a)
 
 Basic import is complete!
 
